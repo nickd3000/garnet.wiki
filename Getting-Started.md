@@ -14,9 +14,16 @@ To add Garnet as a dependency, add the following to your pom.xml file
 
 
 ## General Structure of a Garnet App
-The following code snippet shows a very simple Garnet app that does nothing except create a window and show some debug text.
+The following code snippet shows a very simple Garnet app that does nothing except create a window and show some debug text.  
 The core of every game made with Garnet is a class that extends GarnetApp. This class contains the three main callback functions that the Garnet engine will call throughout the running of the game: init() is called once during startup, and then tick() and draw() are called frequently during the game loop.
 In the example below tick() and draw() are empty and don't do anything in order to make a compact example.
+
+In the main() method we create a Garnet object, the parameters of the constructor define the starting window size.
+We then create an instance of the GeneralStructure class, the first parameter of which is the Garnet object.
+Next we do 3 things:
+- garnet.SetApp is called, passing in the GarnetApp based GeneralStructure object
+- garnet.init() is called
+- garnet.run() is called, which starts the core game loop
 
 ``` java
 import com.physmo.garnet.Garnet;
