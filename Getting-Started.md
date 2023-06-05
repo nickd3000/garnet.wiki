@@ -62,7 +62,7 @@ public class GeneralStructure extends GarnetApp {
 ```
 
 
-## Init Function
+### Init Function
 This is where your setup can be performed. For example, Resources can be loaded, objects can be initialised.
 
 ### Tick Function
@@ -75,4 +75,13 @@ characterXPosition += characterMovementSpeed * delta;
 ```
 
 
-## Draw Function
+### Draw Function
+This is where all graphical operation can be requested.  The method is passed the Graphics object which is used to request drawing of sprites and primitives etc.  
+The draw function will be called frequently and independently of the logic function.
+
+An example of some primitive drawing methods:
+``` java
+g.setColor(Utils.rgb(255,0,0,255));
+g.drawRect(20, 20, 100, 100);
+g.drawCircle(70, 310, 50, 50);
+```
