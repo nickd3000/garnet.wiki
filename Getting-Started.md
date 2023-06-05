@@ -65,7 +65,7 @@ public class GeneralStructure extends GarnetApp {
 ## Init Function
 This is where your setup can be performed. For example, Resources can be loaded, objects can be initialised.
 
-## Tick Function
+### Tick Function
 This is where the game logic is performed. A double value is passed into this method which represents how much time in seconds has passed since the last time tick() was called.  
 > If the logic is running at 60 frames per second, then the delta values will be around 0.016, approximately 1/60 of a second.
 For most elements of a game that change over time, they should be scaled by this value, for example if a character is moving left by som speed value, you would m multiply the speed value by delta:
