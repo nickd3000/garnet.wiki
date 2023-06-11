@@ -1,7 +1,7 @@
 ## Overview
-Most graphic functionality is accessed through the Graphics class, an instance of which is passed to the Draw() method in your GarnetApp derived application.
+Most graphic functionality is accessed through the **Graphics** class, an instance of which is passed to the **Draw()** method in your **GarnetApp** derived application.
 
-A simple example which draws an entire texture object at 100,100 on the display:
+A simple example which draws an entire texture object at position 100,100 to the display:
 ``` Java
 @Override
 public void draw(Graphics g) {
@@ -9,12 +9,41 @@ public void draw(Graphics g) {
 }
 ```
 
-Loading Textures
+## Loading Textures
+To load an image in order to display sprites and graphics, call the method **Texture.loadTexture** passing in the name of the .png format file.
+After loading the texture, register it with the graphics system to enable it for drawing by calling the **addTexture** method of **Graphics**.
+``` Java
+@Override
+public void init(Garnet garnet) {
+    texture = Texture.loadTexture("garnetCrystal.png");
+    garnet.getGraphics().addTexture(texture);
+}
+```
 
-Drawing A Sprite
+## Drawing A Sprite or image
+To draw a Texture to the display, there are several drawImage methods in the Graphics class
 
-Drawing Sprites with TileSheets
+The simplest just draws the entire image to the display at the desired position:
+``` Java
+public void drawImage(Texture texture, int x, int y)
+```
 
-Primitive Drawing
+To specify the texture source coordinates and destination coordinates directly, the following version can be used:
+``` Java
+public void drawImage(Texture texture, float[] vertexCoords, float[] texCoords)
+```
+
+## Drawing Sprites with TileSheets
+The TimeSheet class is a convenient way to refer to multiple smaller image areas from a larger texture.
+To create one, you need to already have created the Texture object that will be the source of the pixel data.
+``` Java
+Texture spritesTexture = Texture.loadTexture(spritesFileName);
+graphics.addTexture(spritesTexture);
+TileSheet spritesTilesheet = new TileSheet(spritesTexture, 16, 16);
+```
+The TileSheet constructor takes 3 parameters, the first is the Texture object containing image data, and the other two represent the width and height of the tiles in the image.  Sub images in the TileSheet are specified by the grid coordinates of each tile.
+Note that the texture still needs to be registered with the Graphics class.
+
+## Primitive Drawing
 
 
