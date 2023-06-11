@@ -21,9 +21,9 @@ public void init(Garnet garnet) {
 ```
 
 ## Drawing A Sprite or image
-To draw a Texture to the display, there are several drawImage methods in the Graphics class
+To draw a **Texture** to the **Display**, there are several **drawImage** methods made available in the **Graphics** class.
 
-The simplest just draws the entire image to the display at the desired position:
+The simplest **drawImage** method draws an entire image **Texture** to the **Display** at the specified position:
 ``` Java
 public void drawImage(Texture texture, int x, int y)
 ```
@@ -34,15 +34,15 @@ public void drawImage(Texture texture, float[] vertexCoords, float[] texCoords)
 ```
 
 ## Drawing Sprites with TileSheets
-The TimeSheet class is a convenient way to refer to multiple smaller image areas from a larger texture.
-To create one, you need to already have created the Texture object that will be the source of the pixel data.
+The **TileSheet** class is a convenient way to refer to multiple smaller image areas from a larger **Texture**.
+To create one, you need to already have created the **Texture** object that will be the source of the pixel data.
 ``` Java
 Texture spritesTexture = Texture.loadTexture(spritesFileName);
 graphics.addTexture(spritesTexture);
 TileSheet spritesTilesheet = new TileSheet(spritesTexture, 16, 16);
 ```
-The TileSheet constructor takes 3 parameters, the first is the Texture object containing image data, and the other two represent the width and height of the tiles in the image.  Sub images in the TileSheet are specified by the grid coordinates of each tile.
-Note that the texture still needs to be registered with the Graphics class.
+The **TileSheet** constructor takes 3 parameters, the first is the **Texture** object containing image data, and the other two represent the width and height of the tiles in the image.  Sub images in the **TileSheet** are specified by the grid coordinates of each tile.
+Note that the texture still needs to be registered with the **Graphics** class.
 
 ## Primitive Drawing
 
