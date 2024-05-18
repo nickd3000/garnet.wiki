@@ -6,20 +6,20 @@ Garnet is a simple 2D game engine for Java offering the following low level
 * Font drawing
 * Tile map support
 
-## Why is garnet?
-* An easy to use, high level game engine
 
 ## Related Projects
 There are two closely related projects that are useful in using Garnet.
-### Garnet Toolkit
+### [Garnet Toolkit](https://github.com/nickd3000/garnettoolkit)
 An optional library offering a host of game-related functionality, such as:
   * Collision
-  * Color primative
+  * Scene Management
+  * Color primitive
   * State machine
   * Entity component system
   * Entity context system
   * Game state management
+  * Utilities
 
-### Garnet Examples
+### [Garnet Examples](https://github.com/nickd3000/garnetexamples)
 Lots of examples for both Garnet and Garnet Toolkit
 
