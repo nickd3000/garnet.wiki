@@ -14,7 +14,7 @@ if (garnet.getInput().getKeyboard().getKeyboardState()[InputKeys.KEY_Z]) System.
 
 ## Mouse Input
 
-Mouse related input is handled by the Mouse object in the Input class.
+Mouse related input is handled by the `Mouse` object in the `Input` class.
 
 ### Mouse Position
 
@@ -49,7 +49,7 @@ Mouse.BUTTON_RIGHT;
 Mouse.BUTTON_MIDDLE;
 ```
 
-To test if a mouse button is currently pressed, the isButtonPressed method can be called:
+To test if a mouse button is currently pressed, the `isButtonPressed` method can be called:
 
 ```
 public boolean isButtonPressed(int mouseButtonId)
@@ -63,7 +63,7 @@ public boolean isButtonFirstPress(int mouseButtonId)
 
 ## Keyboard Input
 
-Keyboard related input is handled by the Keyboard object in the Input class.
+Keyboard related input is handled by the `Keyboard` object in the `Input` class.
 
 The state of the keyboard and the previous frames' keyboard state can be retrieved as follows:
 
@@ -75,17 +75,17 @@ public boolean[] getKeyboardStatePrev()
 Having access to the state from the previous frame allows checking if a key has been newly pressed or release.
 
 The index of each key is provided in the class InputKeys as a list of static integers:
-
+```
 InputKeys.KEY_0 .. KEY_9
 
 InputKeys.KEY_A .. KEY_Z
 
 InputKeys.KEY_LEFT,  KEY_RIGHT etc (Arrow keys)
-
+```
 
 ## Actions
 
-The Action system is a helper class provided by the Input module to simplify creating actions that represent player inputs, like Move Left, Fire button, menu Button etc.
+The Action system is a helper class provided by the `Input` module to simplify creating actions that represent player inputs, like Move Left, Fire button, menu Button etc.
 
 By default, the set of action keys is set up to use the arrows keys and the Z button for the main fire/action button.
 
@@ -96,14 +96,14 @@ public boolean isActionKeyPressed(int actionid)
 public boolean isActionKeyFirstPress(int actionid)
 ```
 
-The action ID's are just integers that specify the defined action, like joystick directions, fire buttons, menu, etc and convenience variables are provided in the InputAction class:
+The action ID's are just integers that specify the defined action, like joystick directions, fire buttons, menu, etc and convenience variables are provided in the `InputAction` class:
 ```
 int InputAction.LEFT;
 int InputAction.FIRE1;
 int InputAction.MENU;
 ...
 ```
-and so on.
+These are simply integers so you can optionally use your own scheme here.
 
 Actions can be redefined using the following method in the Input class:
 
