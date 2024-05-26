@@ -45,5 +45,12 @@ The `TileSheet` constructor takes 3 parameters, the first is the `Texture` objec
 Note that the `Texture` still needs to be registered with the `Graphics` class.
 
 ## Primitive Drawing
+There are several primitive (lines, circles etc) drawing methods in the `Graphics` class.
 
-
+```
+public void drawLine(float x1, float y1, float x2, float y2)
+public void drawRect(float x, float y, float w, float h)
+public void filledRect(float _x, float _y, float _w, float _h)
+public void drawCircle(float x, float y, float w, float h)
+public void filledCircle(float x, float y, float w, float h)
+```
